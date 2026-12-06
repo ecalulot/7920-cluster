@@ -25,7 +25,7 @@ spec:
 
           envFrom:
             # - configMapRef:
-            #		name: linkding-configmp
+            #		name: linkding-configmap
             -	secretRef:
                 name: linkding-container-env
 
