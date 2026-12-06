@@ -23,8 +23,14 @@ spec:
           ports:
             - containerPort: 9090
 
-          securityContext:
-            allowPrivilegeEscalation: false
+          envFrom:
+            # - configMapRef:
+            #		name: linkding-configmp
+            -	secretRef:
+                name: linkding-container-env
+
+            securityContext:
+              allowPrivilegeEscalation: false
 
           volumeMounts:
             - name: linkding-data
