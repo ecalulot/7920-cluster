@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+piVersion: apps/v1
 kind: Deployment
 metadata:
   name: linkding
@@ -24,8 +24,8 @@ spec:
             - containerPort: 9090
 
           envFrom:
-            - configMapRef:
-                name: linkding-configmap
+            # - configMapRef:
+            #     name: linkding-configmap
             - secretRef:
                 name: linkding-container-env
 
