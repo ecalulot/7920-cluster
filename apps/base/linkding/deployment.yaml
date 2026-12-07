@@ -23,7 +23,7 @@ spec:
           ports:
             - containerPort: 9090
 
-          envFrom:
+#          envFrom:
             # - configMapRef:
             #    name: linkding-configmap
 #            - secretRef:
