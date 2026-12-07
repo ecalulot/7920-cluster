@@ -26,8 +26,8 @@ spec:
           envFrom:
             # - configMapRef:
             #    name: linkding-configmap
-            - secretRef:
-                name: linkding-container-env
+#            - secretRef:
+#                name: linkding-container-env
 
           securityContext:
             allowPrivilegeEscalation: false
