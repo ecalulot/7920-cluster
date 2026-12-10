@@ -34,7 +34,7 @@ spec:
       ingress:
         enabled: true
 
-				ingressClassName: traefik
+        ingressClassName: traefik
 
         hosts:
           - grs.efrencalulot.com
