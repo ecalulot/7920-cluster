@@ -39,7 +39,7 @@ spec:
         hosts:
           - grs.efrencalulot.com
 
-        # tls:
-        #   - secretName: grafana-tls-secret
-        #     hosts:
-        #     - grs.efrencalulot.com
+        tls:
+          - secretName: grafana-tls-secret
+            hosts:
+              - grs.efrencalulot.com
