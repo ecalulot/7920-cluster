@@ -35,7 +35,7 @@ spec:
           volumeMounts:
             - name: audiobookshelf-data
               mountPath: /etc/audiobookshelf/config
-              subPath: confi
+              subPath: config
             - name: audiobookshelf-data
               mountPath: /etc/audiobookshelf/metadata
               subPath: metadata
