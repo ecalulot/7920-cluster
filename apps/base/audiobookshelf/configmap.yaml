@@ -5,8 +5,9 @@ metadata:
     namespace: audiobookshelf
 data:
   PORTS: 3005
-  USER: 1000
-  CONFIG_PATH: "/config"
-  METADATA_PATH: "/metadata"
+  #USER: 1000
+  #CONFIG_PATH: "/config"
+  #METADATA_PATH: "/metadata"
   PODCASTS_PATH: "/podcasts"
   AUDIOBOOKS_PATH: "/audiobooks"
+  ROUTER_BASE_PATH: "/audiobookshelf"
