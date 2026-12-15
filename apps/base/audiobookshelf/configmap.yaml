@@ -4,5 +4,5 @@ metadata:
     name: audiobookshelf-configmap
     namespace: audiobookshelf
 data:
-  ports: 3005
-
+  # ports: 3005
+  USER: 1000:1000
