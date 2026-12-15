@@ -4,5 +4,9 @@ metadata:
     name: audiobookshelf-configmap
     namespace: audiobookshelf
 data:
-  # ports: 3005
-  USER: 1000:1000
+  PORTS: 3005
+  USER: 1000
+  CONFIG_PATH: "/config"
+  METADATA_PATH: "/metadata"
+  PODCASTS_PATH: "/podcasts"
+  AUDIOBOOKS_PATH: "/audiobooks"
