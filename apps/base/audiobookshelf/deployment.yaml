@@ -35,22 +35,30 @@ spec:
           #securityContext:
           #  allowPrivilegeEscalation: false
 
-          #volumeMounts:
-          #  - name: audiobookshelf-data
-          #    mountPath: /etc/audiobookshelf/config
-          #    subPath: config
-          #  - name: audiobookshelf-data
-          #    mountPath: /etc/audiobookshelf/metadata
-          #    subPath: metadata
+          volumeMounts:
+            - name: audiobookshelf-config
+              mountPath: /config
+            - name: audiobookshelf-metadata
+              mountPath: /metadata
+              #subPath: metadata
             # additional mount paths for other media
-          #  - name: audiobookshelf-data
-          #    mountPath: /etc/audiobookshelf/audiobooks
+            - name: audiobookshelf-audiobooks
+              mountPath: /audiobooks
           #    subpath: audiobooks
-          #  - name: audiobookshelf-data
-          #    mountPath: /etc/audiobookshelf/podcats
+            - name: audiobookshelf-podcasts
+              mountPath: /podcats
           #    subPath: podcasts
 
-      #volumes:
-      #  - name: audiobookshelf-data
-      #    persistentVolumeClaim:
-      #      claimName: audiobookshelf-data-pvc
+      volumes:
+        - name: audiobookshelf-config
+          persistentVolumeClaim:
+            claimName: audiobookshelf-config
+        - name: audiobookshelf-metadata
+          persistentVolumeClaim:
+            claimName: audiobookshelf-metadata
+        - name: audiobookshelf-audiobooks
+          persistentVolumeClaim:
+            claimName: audiobookshelf-audiobooks
+        - name: audiobookshelf-podcasts
+          persistentVolumeClaim:
+            claimName: audiobookshelf-podcasts
