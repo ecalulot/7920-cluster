@@ -30,6 +30,8 @@ spec:
             #- secretRef:
             #    name: linkding-container-env
 
+      restartPolicy: Always
+
           #securityContext:
           #  allowPrivilegeEscalation: false
 
