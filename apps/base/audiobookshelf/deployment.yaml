@@ -18,11 +18,11 @@ spec:
         #runAsGroup: 1000 # node group ID
 
       containers:
-       - name: audiobookshelf
-         image: ghcr.io/advplyr/audiobookshelf:2.37.0
-         ports:
-           - containerPort: 3005
-             protocol: TCP
+        - name: audiobookshelf
+          image: ghcr.io/advplyr/audiobookshelf:2.37.0
+          ports:
+            - containerPort: 3005
+              protocol: TCP
 
           envFrom:
             - configMapRef:
