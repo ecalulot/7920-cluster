@@ -47,7 +47,7 @@ spec:
           #    mountPath: /etc/audiobookshelf/podcats
           #    subPath: podcasts
 
-      #volumes:
-      #  - name: audiobookshelf-data
-      #    persistentVolumeClaim:
-      #      claimName: audiobookshelf-data-pvc
+      volumes:
+        - name: audiobookshelf-data
+          persistentVolumeClaim:
+            claimName: audiobookshelf-data-pvc
