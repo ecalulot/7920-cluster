@@ -30,8 +30,6 @@ spec:
             #- secretRef:
             #    name: linkding-container-env
 
-      restartPolicy: Always
-
           #securityContext:
           #  allowPrivilegeEscalation: false
 
@@ -49,6 +47,9 @@ spec:
               mountPath: /podcats
           #    subPath: podcasts
 
+
+      restartPolicy: Always
+
       volumes:
         - name: audiobookshelf-config
           persistentVolumeClaim:
@@ -62,3 +63,4 @@ spec:
         - name: audiobookshelf-podcasts
           persistentVolumeClaim:
             claimName: audiobookshelf-podcasts
+
