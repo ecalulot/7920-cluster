@@ -22,6 +22,7 @@ spec:
           image: ghcr.io/advplyr/audiobookshelf:2.37.0
           ports:
             - containerPort: 3005
+              protocol: TCP
 
           envFrom:
             - configMapRef:
@@ -47,7 +48,7 @@ spec:
           #    mountPath: /etc/audiobookshelf/podcats
           #    subPath: podcasts
 
-      volumes:
-        - name: audiobookshelf-data
-          persistentVolumeClaim:
-            claimName: audiobookshelf-data-pvc
+      #volumes:
+      #  - name: audiobookshelf-data
+      #    persistentVolumeClaim:
+      #      claimName: audiobookshelf-data-pvc

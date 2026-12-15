@@ -6,8 +6,8 @@ metadata:
 data:
   PORT: "3005"
   #USER: "1000"
-  CONFIG_PATH: "/config"
-  METADATA_PATH: "/metadata"
-  PODCASTS_PATH: "/podcasts"
-  AUDIOBOOKS_PATH: "/audiobooks"
-  ROUTER_BASE_PATH: "/audiobookshelf"
+  #CONFIG_PATH: "/config"
+  #METADATA_PATH: "/metadata"
+  #PODCASTS_PATH: "/podcasts"
+  #AUDIOBOOKS_PATH: "/audiobooks"
+  #ROUTER_BASE_PATH: "/audiobookshelf"
